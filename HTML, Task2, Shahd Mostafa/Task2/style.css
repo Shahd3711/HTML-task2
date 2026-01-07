@@ -1,0 +1,96 @@
+body {
+    font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #fff1f7);
+    padding: 40px;
+    color: #444;
+}
+
+form {
+    background-color: #ffffff;
+    width: 400px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(255, 105, 180, 0.25);
+}
+
+h2 {
+    text-align: center;
+    color: #e75480;
+    margin-bottom: 20px;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 12px;
+    border: 1px solid #f3b6cc;
+    outline: none;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #e75480;
+    box-shadow: 0 0 6px rgba(231, 84, 128, 0.4);
+}
+
+fieldset {
+    border: 2px dashed #f3b6cc;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+
+legend {
+    color: #e75480;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #e75480;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+input[type="reset"] {
+    background-color: #f3b6cc;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+body[align="center"] {
+    background: linear-gradient(135deg, #ffd6e8, #fff1f7);
+}
+
+Thank {
+    display: block;
+    color: #e75480;
+    font-size: 18px;
+    margin-top: 10px;
+}

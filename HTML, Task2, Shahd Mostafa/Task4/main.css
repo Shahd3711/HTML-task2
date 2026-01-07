@@ -1,0 +1,36 @@
+p{
+    color: red;
+}
+
+p, div{
+    border: 1px solid #ccc;
+}
+
+#mydiv > p.mainClass{
+    background-color: pink;
+    font-weight: bold;
+}
+
+div p{
+    color: purple;
+    font-style: italic;
+}
+
+input[type="text"].myClass{
+    border: 2px solid hotpink;
+    padding: 5px;
+}
+
+div + span{
+    color: green;
+    font-weight: bold;
+}
+
+p.myClass{
+    background-color: lavender;
+}
+
+#mydiv{
+    border: 3px dashed deeppink;
+    padding: 10px;
+}
